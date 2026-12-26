@@ -2,8 +2,7 @@
 
 Four-class classification (glioma, meningioma, pituitary tumor, no tumor) with frozen ImageNet backbones and a new classification head, in TensorFlow/Keras.
 
-By Kiran Fatima. This began as a two-person course project with Syeda Arooj Fatima. The revised code, experiments and report are mine.
-
+By Kiran Fatima. This began as a two-person course project. The revised code, experiments and report are my own.
 ## Results on the test set (1,600 images, 400 per class)
 
 | Model | Total parameters | Accuracy | Macro F1 |
